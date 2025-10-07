@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+requests
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic
+celery[redis]
+redis
+boto3
+alembic
